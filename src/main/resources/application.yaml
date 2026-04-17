@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: AttendanceManager
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: Kg@123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      # 'update' creates/modifies tables automatically based on your Entity classes
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        # Formats the SQL in the console to be readable
+        format_sql: true
+
+  # Optional: Increase file upload size if your app handles avatars/attachments
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 2MB
